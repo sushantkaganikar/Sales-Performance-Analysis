@@ -49,6 +49,13 @@ Power BI: Dashboard creation and data visualization.
 - Compare category performance across regions.
 - Support business decisions through data visualization.
 
+- ## Key Business Insights
+
+- Midwest emerged as the top-performing region in terms of total sales.
+- Computers was the highest-performing product category by total sales.
+- Austin was the top-performing salesperson based on total sales generated.
+- May recorded the highest total sales among the months analyzed.
+
 ## Power BI Dashboard
 
 ![Sales Performance Dashboard](sales-dashboard.png)
