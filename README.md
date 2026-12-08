@@ -1,13 +1,28 @@
-# Sales Performance Analysis
+Sales Performance Analysis
 
-## Project Overview
-This project focuses on analyzing sales data to identify trends and generate business insights using Python, Excel, and Power BI.
+Project Overview
 
-## Tools Used
-- Python
-- Pandas
-- Excel
-- Power BI
+This project analyzes sales data to identify sales trends, evaluate business performance, and generate meaningful insights through data analysis and visualization.
+
+Objectives
+
+Analyze overall sales performance.
+
+Identify sales trends and patterns.
+
+Evaluate performance across different regions and product categories.
+
+Present key findings through an interactive Power BI dashboard.
+
+Tools & Technologies
+
+Python: Data cleaning and exploratory data analysis.
+
+Pandas & NumPy: Data manipulation and analysis.
+
+Excel: Data analysis and reporting.
+
+Power BI: Dashboard creation and data visualization.
 
 ## Power BI Dashboard
 
