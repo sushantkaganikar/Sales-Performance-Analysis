@@ -24,6 +24,15 @@ Excel: Data analysis and reporting.
 
 Power BI: Dashboard creation and data visualization.
 
+## Key Performance Indicators (KPIs)
+
+| KPI | Value |
+|---|---:|
+| Total Sales | $7.69M |
+| Total Orders | 2.02K |
+| Average Sales | $3.81K |
+| Average Shipping Days | 2.98 Days |
+
 ## Power BI Dashboard
 
 ![Sales Performance Dashboard](sales-dashboard.png)
