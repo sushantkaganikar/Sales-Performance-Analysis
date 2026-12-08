@@ -33,6 +33,22 @@ Power BI: Dashboard creation and data visualization.
 | Average Sales | $3.81K |
 | Average Shipping Days | 2.98 Days |
 
+## Analysis Performed
+
+- **Regional Sales Analysis:** Compared total sales across different regions.
+- **Salesperson Performance:** Evaluated sales contributions by individual salespersons.
+- **Monthly Sales Trends:** Analyzed sales performance across different months.
+- **Regional Category Analysis:** Compared product category sales across regions.
+- **Category Performance:** Identified sales contributions from different product categories.
+
+## Business Objectives
+
+- Understand regional sales performance.
+- Evaluate individual salesperson contributions.
+- Identify monthly sales patterns.
+- Compare category performance across regions.
+- Support business decisions through data visualization.
+
 ## Power BI Dashboard
 
 ![Sales Performance Dashboard](sales-dashboard.png)
