@@ -1,6 +1,6 @@
-Sales Performance Analysis
+# Sales Performance Analysis
 
-Project Overview
+# Project Overview
 
 This project analyzes sales data to identify sales trends, evaluate business performance, and generate meaningful insights through data analysis and visualization.
 
@@ -14,7 +14,7 @@ Evaluate performance across different regions and product categories.
 
 Present key findings through an interactive Power BI dashboard.
 
-Tools & Technologies
+# Tools & Technologies
 
 Python: Data cleaning and exploratory data analysis.
 
